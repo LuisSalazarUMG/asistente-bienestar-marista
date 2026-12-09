@@ -1,0 +1,15 @@
+# Núcleo del prototipo
+streamlit>=1.39,<2
+scikit-learn>=1.5,<2
+python-dotenv>=1.0,<2
+
+# Generación opcional con OpenAI
+openai>=1.50,<2
+
+# Webhook opcional de Telegram
+fastapi>=0.115,<1
+uvicorn[standard]>=0.32,<1
+httpx>=0.27,<1
+
+# Pruebas
+pytest>=8.3,<10

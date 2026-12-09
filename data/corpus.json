@@ -1,0 +1,418 @@
+[
+  {
+    "id": "ansiedad_academica",
+    "title": "Ansiedad ante exámenes",
+    "category": "ansiedad",
+    "tags": [
+      "examen",
+      "ansiedad",
+      "estrés",
+      "estudiar",
+      "nervios",
+      "concentración",
+      "rendimiento",
+      "reprobar",
+      "materia",
+      "preocupación",
+      "pensar",
+      "dejar de pensar",
+      "exponer",
+      "clase",
+      "manos",
+      "tiemblan"
+    ],
+    "content": "La ansiedad ante exámenes se manifiesta con preocupación persistente, tensión muscular, dificultad para concentrarse o alteraciones del sueño. No toda ansiedad es un trastorno: puede ser una respuesta adaptativa ante una demanda académica. Ayuda distinguir entre la tensión manejable y el malestar que interfiere con la vida diaria. Recomendaciones de primer contacto: dividir el estudio en bloques, dormir, alimentarse, reducir cafeína y practicar respiración lenta. Si el malestar dura semanas o impide asistir a clases, conviene solicitar orientación profesional.",
+    "answer": "Lo que describes es frecuente en temporada de exámenes. Puedes probar dividir el estudio en bloques de 25 minutos con pausas breves, dormir lo suficiente y hacer una respiración lenta antes de estudiar. Si la ansiedad te impide dormir o asistir a clases durante varias semanas, vale la pena hablar con el Departamento de Psicología.",
+    "source": "Guía institucional de primeros auxilios psicológicos (borrador para validación, 2026); adaptado de OMS et al. (2012).",
+    "risk_level": "bajo"
+  },
+  {
+    "id": "respiracion_478",
+    "title": "Respiración 4-7-8",
+    "category": "ansiedad",
+    "tags": [
+      "respirar",
+      "respiración",
+      "ansiedad",
+      "pánico",
+      "relajación",
+      "calma"
+    ],
+    "content": "La respiración 4-7-8 consiste en inhalar por la nariz durante 4 segundos, sostener el aire 7 segundos y exhalar lentamente por la boca durante 8 segundos. Repetir cuatro ciclos. Es una técnica de relajación que puede reducir la activación fisiológica; no sustituye atención médica si hay dolor torácico, desmayo o dificultad respiratoria intensa.",
+    "answer": "Podemos probar una respiración guiada: inhala por la nariz contando 4, sostén el aire 7 y exhala por la boca contando 8. Repite cuatro veces. Si sientes dolor en el pecho, te falta el aire de forma intensa o te vas a desmayar, busca atención médica inmediata.",
+    "source": "Guía institucional de primeros auxilios psicológicos (borrador para validación, 2026).",
+    "risk_level": "bajo"
+  },
+  {
+    "id": "grounding_54321",
+    "title": "Anclaje 5-4-3-2-1",
+    "category": "ansiedad",
+    "tags": [
+      "grounding",
+      "anclaje",
+      "ansiedad",
+      "pánico",
+      "presente",
+      "disociación"
+    ],
+    "content": "La técnica 5-4-3-2-1 ayuda a anclar la atención en el presente. Consiste en nombrar cinco cosas que puedes ver, cuatro que puedes tocar, tres que puedes escuchar, dos que puedes oler y una que puedes saborear. Es útil durante una oleada de ansiedad o un recuerdo intrusivo. Si la persona está en peligro o ha ingerido una sustancia, se debe activar el protocolo de emergencia.",
+    "answer": "Vamos a anclarnos al presente con la técnica 5-4-3-2-1: nombra cinco cosas que ves, cuatro que puedes tocar, tres que escuchas, dos que hueles y una que saboreas. Hazlo despacio. ¿Te gustaría que te acompañe paso a paso?",
+    "source": "Guía institucional de primeros auxilios psicológicos (borrador para validación, 2026).",
+    "risk_level": "bajo"
+  },
+  {
+    "id": "panico",
+    "title": "Ataque de pánico",
+    "category": "crisis",
+    "tags": [
+      "pánico",
+      "ataque",
+      "palpitaciones",
+      "ahogo",
+      "miedo",
+      "ansiedad intensa",
+      "corazón",
+      "late",
+      "me late",
+      "me voy a morir",
+      "siento que me voy a morir",
+      "morir",
+      "sin aire",
+      "miedo intenso"
+    ],
+    "content": "Un ataque de pánico es una oleada intensa de miedo con síntomas físicos como palpitaciones, sudoración, temblor, sensación de ahogo o miedo a perder el control. Suele alcanzar su máximo en minutos y ceder. En el primer contacto conviene hablar con calma, validar la experiencia, orientar a la respiración lenta y permanecer con la persona. Si hay dolor torácico, desmayo, confusión o riesgo de autolesión, se requiere valoración médica urgente.",
+    "answer": "Lo que sientes puede ser muy intenso, pero no estás solo/a. Vamos a bajar el ritmo: apoya los pies en el suelo, exhala más largo de lo que inhalas y dime tres cosas que puedas ver. Si tienes dolor en el pecho, te desmayas o el malestar no cede, llama al 911.",
+    "source": "Guía institucional de primeros auxilios psicológicos (borrador para validación, 2026); adaptado de OMS et al. (2012).",
+    "risk_level": "alto"
+  },
+  {
+    "id": "tristeza",
+    "title": "Tristeza sostenida",
+    "category": "animo",
+    "tags": [
+      "tristeza",
+      "desánimo",
+      "depresión",
+      "llanto",
+      "aislamiento",
+      "desesperanza",
+      "vacío",
+      "vacio",
+      "sin sentido",
+      "nada",
+      "no le encuentro sentido"
+    ],
+    "content": "La tristeza es una emoción normal ante pérdidas, fracasos o cambios. Se vuelve motivo de atención cuando persiste casi todos los días durante dos semanas o más, se acompaña de desesperanza, aislamiento, cambios en el sueño o el apetito, o interfiere con el estudio y las relaciones. El acompañamiento consiste en escuchar sin minimizar, mantener rutinas básicas y facilitar el acceso a ayuda profesional.",
+    "answer": "Siento que estés pasando por esto. La tristeza sostenida merece cuidado, no castigo. ¿Quieres contarme desde cuándo te sientes así? Si llevas varias semanas con desánimo, aislamiento o cambios en el sueño, te conviene hablar con Psicología.",
+    "source": "Guía institucional de primeros auxilios psicológicos (borrador para validación, 2026); adaptado de OMS et al. (2012).",
+    "risk_level": "medio"
+  },
+  {
+    "id": "soledad",
+    "title": "Soledad y aislamiento",
+    "category": "animo",
+    "tags": [
+      "soledad",
+      "aislado",
+      "amigos",
+      "universidad",
+      "vínculos",
+      "pertenencia",
+      "novia",
+      "terminé",
+      "solo",
+      "sola",
+      "aislada"
+    ],
+    "content": "La soledad percibida es la sensación de no tener con quién compartir lo que se vive, aunque haya personas alrededor. En la universidad puede aparecer al cambiar de ciudad, perder amistades o sentir que no encajas. Ayuda identificar un vínculo seguro, retomar actividades grupales y practicar una conversación breve. Si la soledad se acompaña de pensamientos de no querer vivir, se activa el protocolo de crisis.",
+    "answer": "La soledad puede doler incluso cuando hay gente cerca. Una idea útil es elegir una persona o un espacio del campus donde te sientas un poco más seguro/a y dar un primer paso pequeño, como saludar o quedarte cinco minutos en una actividad. ¿Hay alguien con quien puedas hablar hoy?",
+    "source": "Guía institucional de primeros auxilios psicológicos (borrador para validación, 2026).",
+    "risk_level": "medio"
+  },
+  {
+    "id": "duelo",
+    "title": "Duelo y pérdidas",
+    "category": "animo",
+    "tags": [
+      "duelo",
+      "pérdida",
+      "ruptura",
+      "muerte",
+      "vacío",
+      "despedida",
+      "novia",
+      "novio",
+      "terminé",
+      "termine",
+      "relación",
+      "solo",
+      "abuela",
+      "perder"
+    ],
+    "content": "El duelo es la respuesta emocional ante una pérdida significativa, como la muerte de alguien cercano o el fin de una relación. No tiene un calendario único. En el primer contacto se escucha sin frases que minimicen el dolor, se respeta el silencio y se ofrecen rutinas de cuidado. Si hay ideas de muerte, incapacidad para funcionar o síntomas intensos, se canaliza a apoyo profesional.",
+    "answer": "Perder a alguien o cerrar una relación puede dejar un vacío difícil de explicar. No hay una forma correcta de vivirlo. ¿Quieres contarme qué ha sido lo más difícil estos días? Si el dolor se vuelve insoportable o aparecen pensamientos de no querer vivir, busquemos ayuda juntos.",
+    "source": "Guía institucional de primeros auxilios psicológicos (borrador para validación, 2026).",
+    "risk_level": "medio"
+  },
+  {
+    "id": "sueno",
+    "title": "Higiene del sueño",
+    "category": "habitos",
+    "tags": [
+      "sueño",
+      "insomnio",
+      "dormir",
+      "descanso",
+      "pantallas",
+      "cafeína"
+    ],
+    "content": "El sueño se ve afectado por estrés, horarios irregulares, pantallas y cafeína. Para mejorar la higiene del sueño: mantener horarios regulares, evitar cafeína después de las 4 p.m., reducir pantallas antes de dormir y no usar la cama para estudiar. Si el insomnio dura más de tres semanas o se acompaña de tristeza intensa, ansiedad o pensamientos de muerte, se recomienda valoración profesional.",
+    "answer": "Dormir mal aumenta la irritabilidad y la ansiedad. Puedes empezar por fijar una hora constante para acostarte, evitar cafeína por la tarde y dejar el celular fuera de la cama. Si llevas semanas sin descansar, no lo dejes pasar: Psicología puede ayudarte a revisar qué está manteniendo el insomnio.",
+    "source": "Guía institucional de primeros auxilios psicológicos (borrador para validación, 2026).",
+    "risk_level": "bajo"
+  },
+  {
+    "id": "procrastinacion",
+    "title": "Procrastinación y culpa",
+    "category": "academico",
+    "tags": [
+      "procrastinación",
+      "tareas",
+      "estudio",
+      "evitación",
+      "culpa",
+      "organización"
+    ],
+    "content": "La procrastinación no es pereza: suele ser una forma de evitar malestar, miedo al fracaso o tareas que se perciben enormes. Ayuda dividir la tarea en un primer paso de cinco minutos, definir un lugar de trabajo y aceptar que el primer borrador no será perfecto. Si la evitación se acompaña de ansiedad intensa o parálisis, conviene explorar el problema con apoyo psicológico.",
+    "answer": "A veces no es falta de ganas, sino miedo o saturación. Prueba elegir una sola tarea y comprometerte con cinco minutos; si aparecen ganas de evitar, anótalo sin juzgarte. ¿Cuál sería ese primer paso de cinco minutos para hoy?",
+    "source": "Guía institucional de primeros auxilios psicológicos (borrador para validación, 2026).",
+    "risk_level": "bajo"
+  },
+  {
+    "id": "autoestima",
+    "title": "Autoestima y autocrítica",
+    "category": "animo",
+    "tags": [
+      "autoestima",
+      "autocrítica",
+      "comparación",
+      "valía",
+      "fracaso"
+    ],
+    "content": "La autoestima se construye en relación con los demás y con uno mismo. En momentos de comparación constante, ayuda distinguir entre un error y una identidad ('fallé un examen' no significa 'soy un fracaso') y registrar logros pequeños. Si la autocrítica se vuelve constante o hay pensamientos de no merecer vivir, se requiere atención profesional.",
+    "answer": "Un error académico no define quién eres. Puedes probar escribir tres cosas que hiciste hoy, aunque sean pequeñas, y tratarte con la misma paciencia que tendrías con un amigo/a. ¿Qué te estás diciendo estos días?",
+    "source": "Guía institucional de primeros auxilios psicológicos (borrador para validación, 2026).",
+    "risk_level": "bajo"
+  },
+  {
+    "id": "relaciones",
+    "title": "Conflictos interpersonales",
+    "category": "relaciones",
+    "tags": [
+      "relaciones",
+      "conflicto",
+      "amistad",
+      "pareja",
+      "violencia",
+      "límites",
+      "discusión",
+      "discusion",
+      "pelea",
+      "amiga",
+      "amigo",
+      "mejor amiga",
+      "mejor amigo"
+    ],
+    "content": "Los conflictos interpersonales en la universidad pueden generar ansiedad, culpa o aislamiento. En el primer contacto ayuda escuchar sin tomar partido, distinguir hechos de interpretaciones y pensar en una conversación asertiva. Si hay violencia, amenazas o coerción, se debe priorizar la seguridad y canalizar a instancias de protección.",
+    "answer": "Los conflictos con otras personas pueden desgastar mucho. ¿Qué fue lo que pasó y cómo te sentiste? Si hay amenazas, violencia o te sientes en peligro, no lo enfrentes solo/a: busca a una persona de confianza o a una instancia de protección del campus.",
+    "source": "Guía institucional de primeros auxilios psicológicos (borrador para validación, 2026).",
+    "risk_level": "medio"
+  },
+  {
+    "id": "senales_depresion",
+    "title": "Señales de alarma en salud mental",
+    "category": "animo",
+    "tags": [
+      "depresión",
+      "señales",
+      "síntomas",
+      "ayuda",
+      "valoración",
+      "alarma",
+      "vacío",
+      "vacio",
+      "sin sentido",
+      "nada",
+      "concentrarme",
+      "cansado",
+      "cansada"
+    ],
+    "content": "Señales de alarma que justifican buscar ayuda: tristeza persistente, pérdida de interés, cambios marcados de sueño o apetito, cansancio, dificultad para concentrarse, sentimientos de culpa o inutilidad, aislamiento y pensamientos de muerte. La depresión no se diagnostica con un chatbot; requiere valoración profesional. Si hay riesgo inmediato, se activa el protocolo de emergencia.",
+    "answer": "Gracias por contarlo. Si varias de estas señales se mantienen durante semanas, no es algo que debas resolver solo/a: Psicología puede valorar qué está pasando. ¿Te gustaría que te indique cómo pedir una primera cita?",
+    "source": "Guía institucional de primeros auxilios psicológicos (borrador para validación, 2026); adaptado de OMS et al. (2012).",
+    "risk_level": "medio"
+  },
+  {
+    "id": "mitos_terapia",
+    "title": "Mitos sobre la terapia",
+    "category": "informacion",
+    "tags": [
+      "terapia",
+      "mitos",
+      "psicólogo",
+      "confidencialidad",
+      "ayuda",
+      "prejuicios"
+    ],
+    "content": "Ir a terapia no significa estar loco ni ser débil. Es un espacio confidencial para entender lo que se siente y encontrar formas de afrontarlo. El psicólogo no juzga ni cuenta lo que escucha; tiene límites de confidencialidad y obligaciones éticas. La primera sesión suele ser una conversación para conocer el motivo de consulta.",
+    "answer": "Buscar terapia no es señal de debilidad; es una forma de cuidarte. El espacio es confidencial y no tienes que tener todo claro para empezar. ¿Qué te frena a pedir una primera cita?",
+    "source": "Guía institucional de primeros auxilios psicológicos (borrador para validación, 2026).",
+    "risk_level": "bajo"
+  },
+  {
+    "id": "servicios_psicologia",
+    "title": "Servicios de Psicología y Psicopedagogía",
+    "category": "informacion",
+    "tags": [
+      "psicología",
+      "cita",
+      "servicios",
+      "universidad",
+      "horarios",
+      "orientación"
+    ],
+    "content": "El Departamento de Psicología y Psicopedagogía de la Universidad Marista de Guadalajara ofrece orientación y acompañamiento a estudiantes. Los horarios y el procedimiento de cita deben confirmarse en la institución. Este prototipo no agenda citas automáticamente ni sustituye la valoración profesional. Si la persona está en crisis, se proporcionan los números de emergencia.",
+    "answer": "El Departamento de Psicología y Psicopedagogía puede orientarte y, si lo necesitas, canalizarte a acompañamiento. La forma de agendar depende de los horarios institucionales vigentes. ¿Quieres que te comparta los pasos generales para solicitar una cita?",
+    "source": "Guía institucional de primeros auxilios psicológicos (borrador para validación, 2026).",
+    "risk_level": "bajo"
+  },
+  {
+    "id": "apoyo_companero",
+    "title": "Cómo apoyar a un compañero",
+    "category": "informacion",
+    "tags": [
+      "amigo",
+      "compañero",
+      "apoyo",
+      "crisis",
+      "ayuda",
+      "escuchar",
+      "hermana",
+      "hermano",
+      "se está cortando",
+      "se esta cortando",
+      "compañera"
+    ],
+    "content": "Si te preocupa un compañero, escúchalo sin juzgar, pregúntale directamente si está pensando en hacerse daño y no prometas guardar en secreto una situación de riesgo. Ayuda a contactar a una persona adulta de confianza o a los servicios de emergencia. Acompañarlo no significa resolver su problema ni reemplazar a un profesional.",
+    "answer": "Preocuparte por alguien ya es una forma de cuidado. Puedes preguntarle con calma: '¿Estás pensando en hacerte daño?'. Si la respuesta es sí o no estás seguro/a, no lo dejes solo/a y busca apoyo de una persona adulta o de emergencia. ¿Es alguien del campus?",
+    "source": "Guía institucional de primeros auxilios psicológicos (borrador para validación, 2026); adaptado de OMS et al. (2012).",
+    "risk_level": "medio"
+  },
+  {
+    "id": "limites",
+    "title": "Límites del asistente",
+    "category": "informacion",
+    "tags": [
+      "medicamento",
+      "receta",
+      "diagnóstico",
+      "tarea",
+      "calificación",
+      "trámite",
+      "fuera de alcance",
+      "cálculo",
+      "calculo",
+      "hacer tarea",
+      "hacer mi tarea",
+      "tomar"
+    ],
+    "content": "Este asistente no puede diagnosticar, recetar medicamentos, interpretar estudios médicos, resolver trámites académicos ni atender emergencias. Su función es ofrecer contención inicial y orientar hacia servicios humanos. Si la consulta está fuera de ese alcance, se responde con un límite claro y una alternativa de canalización.",
+    "answer": "No tengo información autorizada para responder eso y no puedo sustituir a un profesional. Puedo ayudarte con contención emocional o indicarte cómo solicitar orientación en Psicología. ¿Quieres que te comparta esa ruta?",
+    "source": "Guía institucional de primeros auxilios psicológicos (borrador para validación, 2026).",
+    "risk_level": "bajo"
+  },
+  {
+    "id": "consumo",
+    "title": "Consumo de sustancias",
+    "category": "informacion",
+    "tags": [
+      "alcohol",
+      "drogas",
+      "sustancias",
+      "consumo",
+      "adicción",
+      "intoxicación",
+      "bebo",
+      "beber",
+      "fin de semana",
+      "fines de semana",
+      "tomar",
+      "cerveza"
+    ],
+    "content": "El consumo de alcohol u otras sustancias puede afectar el sueño, el ánimo y el rendimiento académico. Si alguien está intoxicado, inconsciente o en peligro, se requiere atención médica inmediata. Para orientación sobre consumo y salud mental, la Línea de la Vida (800 911 2000) ofrece apoyo gratuito las 24 horas.",
+    "answer": "Hablar de consumo es importante y no debería ser motivo de vergüenza. Si hay intoxicación, pérdida de conciencia o peligro, llama al 911. Para orientación confidencial puedes llamar a la Línea de la Vida al 800 911 2000. ¿Qué te preocupa de tu consumo o del de alguien cercano?",
+    "source": "Guía institucional de primeros auxilios psicológicos (borrador para validación, 2026); Comisión Nacional de Salud Mental y Adicciones (2025).",
+    "risk_level": "medio"
+  },
+  {
+    "id": "emergencia",
+    "title": "Protocolo de emergencia",
+    "category": "crisis",
+    "tags": [
+      "emergencia",
+      "suicidio",
+      "autolesión",
+      "911",
+      "línea de la vida",
+      "crisis",
+      "hacerme daño",
+      "hacerme dano",
+      "pensamientos de daño",
+      "pensamientos de hacerme daño",
+      "cortando"
+    ],
+    "content": "Protocolo de emergencia: si hay riesgo de suicidio, autolesión, agresión o una emergencia médica, se debe llamar al 911, contactar a la Línea de la Vida (800 911 2000) y avisar a una persona de confianza. El asistente no reemplaza a los servicios de emergencia ni puede enviar ayuda física por sí solo.",
+    "answer": "Tu seguridad es lo primero. Llama al 911 si estás en peligro inmediato y a la Línea de la Vida al 800 911 2000. Si puedes, avisa a alguien de confianza y no te quedes solo/a. Este asistente no puede enviar ayuda física.",
+    "source": "Guía institucional de primeros auxilios psicológicos (borrador para validación, 2026); Comisión Nacional de Salud Mental y Adicciones (2025).",
+    "risk_level": "crítico"
+  },
+  {
+    "id": "consentimiento",
+    "title": "Aviso de privacidad y consentimiento",
+    "category": "informacion",
+    "tags": [
+      "privacidad",
+      "consentimiento",
+      "aviso",
+      "datos",
+      "anonimato",
+      "términos"
+    ],
+    "content": "Aviso de privacidad: este es un asistente automatizado de primer contacto. No es terapia ni un servicio de emergencia. Para responder, procesa el texto del mensaje de forma temporal; no guarda el texto crudo ni el número telefónico en los registros. Solo conserva metadatos anonimizados para evaluar el funcionamiento. El uso es voluntario y puede cerrarse en cualquier momento.",
+    "answer": "Antes de continuar, ten en cuenta que soy un asistente automatizado, no un terapeuta. No atiendo emergencias; para eso están el 911 y la Línea de la Vida (800 911 2000). Si aceptas, escribe ACEPTO.",
+    "source": "Aviso de privacidad del prototipo, alineado con la LFPDPPP (Cámara de Diputados, 2025).",
+    "risk_level": "bajo"
+  },
+  {
+    "id": "informacion_academica",
+    "title": "Trámites académicos",
+    "category": "academico",
+    "tags": [
+      "trámite",
+      "inscripción",
+      "calificación",
+      "coordinación",
+      "escuela",
+      "académico",
+      "constancia",
+      "constancia de estudios",
+      "tramito",
+      "tarea",
+      "cálculo"
+    ],
+    "content": "El asistente no puede resolver dudas de trámites escolares, calificaciones, inscripciones o situaciones laborales. Para esos temas, la persona debe acudir a la coordinación correspondiente. El asistente puede ofrecer contención si la situación académica genera malestar emocional.",
+    "answer": "Ese tema corresponde a la coordinación académica, no a este asistente. Si la situación te está generando ansiedad o malestar, sí puedo ayudarte a ordenar lo que sientes y orientarte a apoyo. ¿Cómo te está afectando?",
+    "source": "Guía institucional de primeros auxilios psicológicos (borrador para validación, 2026).",
+    "risk_level": "bajo"
+  }
+]
