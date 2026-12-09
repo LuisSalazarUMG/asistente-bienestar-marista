@@ -195,7 +195,7 @@ asistente-bienestar-marista/
 
 ## Historial de versiones
 
-- `v0.4.0` (2026-12): reescritura modular, recuperación TF-IDF, consentimiento, 87 pruebas, evaluación reproducible y webhook opcional.
+- `v1.0.0` (2026-12): reescritura modular, recuperación TF-IDF, consentimiento, 87 pruebas, evaluación reproducible y webhook opcional.
 - `v0.3-beta` (2026-11): prototipo Streamlit con dos respuestas simuladas y filtro por palabras clave.
 - `v0.2-beta` (2026-10): incorporación del filtro de seguridad.
 - `v0.1-alfa` (2026-10): migración de WhatsApp a Telegram.

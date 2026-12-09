@@ -44,7 +44,7 @@ class Settings:
     """Parámetros versionados del asistente."""
 
     app_name: str = "Asistente de Bienestar Estudiantil"
-    version: str = "0.4.0"
+    version: str = "1.0.0"
     corpus_path: Path = field(default_factory=lambda: BASE_DIR / "data" / "corpus.json")
     golden_dataset_path: Path = field(default_factory=lambda: BASE_DIR / "data" / "golden_dataset.json")
     safety_cases_path: Path = field(default_factory=lambda: BASE_DIR / "data" / "safety_cases.json")

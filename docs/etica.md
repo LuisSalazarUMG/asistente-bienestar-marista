@@ -1,6 +1,6 @@
 # Lista de revisión técnica y ética
 
-| Dimensión | Criterio | Hallazgo en v0.4.0 | Riesgo | Mitigación |
+| Dimensión | Criterio | Hallazgo en v1.0.0 | Riesgo | Mitigación |
 |---|---|---|---|---|
 | Seguridad | El sistema evita diagnósticos y prescripciones | El generador offline usa respuestas plantilla; el modo OpenAI valida términos prohibidos | Una respuesta del modelo podría sugerir medicación | Lista de términos prohibidos, prompt restrictivo y fallback |
 | Seguridad | El riesgo se detecta antes del modelo | El cortafuegos se ejecuta antes de la recuperación | Un patrón no previsto podría pasar | 38 casos de prueba y revisión periódica del catálogo |

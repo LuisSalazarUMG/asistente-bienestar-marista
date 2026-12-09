@@ -1,4 +1,4 @@
-# Arquitectura del prototipo v0.4.0
+# Arquitectura del prototipo v1.0.0
 
 ## Vista general
 

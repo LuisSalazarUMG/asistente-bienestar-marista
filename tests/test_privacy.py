@@ -5,7 +5,7 @@ from src.text_utils import hash_identifier
 
 
 def test_logger_filters_unknown_fields(tmp_path):
-    logger = SessionLogger(tmp_path / "logs.jsonl", "0.4.0")
+    logger = SessionLogger(tmp_path / "logs.jsonl", "1.0.0")
     row = logger.log(
         {
             "session_id": "abc",
@@ -17,7 +17,7 @@ def test_logger_filters_unknown_fields(tmp_path):
     assert "texto_crudo" not in row
     assert "telefono" not in row
     assert row["session_id"] == "abc"
-    assert row["app_version"] == "0.4.0"
+    assert row["app_version"] == "1.0.0"
 
 
 def test_hash_is_deterministic_and_not_reversible():

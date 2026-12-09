@@ -1,4 +1,4 @@
-# Evaluación del prototipo v0.4.0
+# Evaluación del prototipo v1.0.0
 
 - Fecha: 2026-12-08
 - Documentos del corpus: 20
@@ -34,10 +34,10 @@ Matriz de conteo:
 
 | Métrica | Milisegundos |
 |---|---:|
-| Promedio | 3.04 |
-| Mediana | 2.81 |
-| Percentil 95 | 4.85 |
-| Máximo | 6.02 |
+| Promedio | 3.33 |
+| Mediana | 3.35 |
+| Percentil 95 | 5.57 |
+| Máximo | 10.69 |
 
 ## Notas
 
